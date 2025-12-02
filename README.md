@@ -9,7 +9,12 @@ Système de gestion de livre dans une bibliothèque avec l'ajout d'un livre (tit
 ### Structure:
 
 + Un livre est représenté par cette struct: 
-    `struct Livre {titre : String, auteur : String, annee: u32, disponible: bool,}`
+    `struct Livre {
+        titre : String, 
+        auteur : String, 
+        annee: u32, 
+        disponible: bool,
+    }`
 
 + Ensuite les  livres sont enregistrés dans un `Vec<Livre>`.
 + Les fonctions sont séparés pour chaque action dans la gestion de la bibliothèque:

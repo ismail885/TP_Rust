@@ -119,9 +119,9 @@ fn emprunter(livres: &mut  Vec<Livre>) {
         if livre.titre.to_lowercase() == titre.to_lowercase() {
             if livre.disponible {
                 livre.disponible  =  false;
-                println!("Livre '{}' emprunté", livre.titre);
+                println!("Livre {} emprunté", livre.titre);
             } else {
-                println!("Le  livre '{}' est déjà emprunté", livre.titre);
+                println!("Le  livre {} est déjà emprunté", livre.titre);
             }
             return;
         }
@@ -146,9 +146,9 @@ fn retourner(livres: &mut Vec<Livre>) {
         if livre.titre.to_lowercase() == titre.to_lowercase() {
             if !livre.disponible {
                 livre.disponible = true;
-                println!("Livre '{}' retourné", livre.titre);
+                println!("Livre {} retourné", livre.titre);
             } else {
-                println!("Livre '{}' est déjà disponible", livre.titre);
+                println!("Livre {} est déjà disponible", livre.titre);
             }
             return;
         }
